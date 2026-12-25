@@ -166,3 +166,6 @@ lighting 5-6, ink 6, textures 5-6, characters 7, depth 6-7, composition 6-7 (fro
 - Golden rim light done as an offset outer copy turns every hat into a picture frame: inner rim only, head/torso only.
 - Balcony/railing rails at chest height through characters: put the lens ~2.5 m up so rails cross legs, not torsos.
 - Flat holds read as freezes in QA (frozen span ≥12 f): every hold needs a creeping push-in.
+
+## Upgrade pass (always, 25 Dec 2026)
+Before the first render do the upgrade pass in `video-director` section 0c: name at least 3 faults of this picture, write `fault -> effect -> where`, compare plain and upgraded stills side by side. For characters load `character-movement`. House rules win over any effect: no shake or flicker, slow push-in only.
